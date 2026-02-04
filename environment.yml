@@ -1,11 +1,13 @@
 name: nlp_tweets
 channels:
   - conda-forge
+  - pytorch
 dependencies:
   - python=3.11
   - jupyterlab
   - ipykernel
   - pandas>=1.5.0
+  - numpy
   - matplotlib>=3.5.0
   - datasets>=2.0.0
   - tqdm
@@ -16,6 +18,18 @@ dependencies:
   - spacy
   - emoji
   - anthropic
+  # Lab 6, 7, 8: Word embeddings
+  - gensim
+  # Lab 7: Topic modeling
+  - pyldavis
+  # Lab 8: Deep learning
+  - pytorch
+  - pip
+  - pip:
+    # Lab 9: Transformers
+    - transformers
+    - accelerate
+    - sentencepiece
   #create your environment run: conda env create -f environment.yml
   #or update your environment run: conda env update --f environment.yml --prune
   #activate your environment run : conda activate nlp_tweets
