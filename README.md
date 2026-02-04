@@ -5,7 +5,7 @@
 - Sunny Wicklein
 - Justus Jochum
 
-## Aufgabenverteilung (Notebooks)
+## Verantwortlichkeiten (Notebooks)
 
 - Justus Jochum: Lab 2, Lab 5, Lab 8
 - Hikmet Acig: Lab 4, Lab 6, Lab 10
